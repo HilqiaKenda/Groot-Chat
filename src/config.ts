@@ -1,8 +1,8 @@
+import cloudinary from "cloudinary";
 import dotenv from "dotenv";
 import bunyan from "bunyan";
-import cloudinary from "cloudinary";
 
-dotenv.config({});
+dotenv.config();
 
 class Config {
   public DATABASE_URL: string | undefined;
@@ -28,7 +28,7 @@ class Config {
     this.REDIS_HOST = process.env.REDIS_HOST || "";
     this.CLOUD_NAME = process.env.CLOUD_NAME || "";
     this.CLOUD_API_KEY = process.env.CLOUD_API_KEY || "";
-    this.CLOUD_API_SECRET = process.env.API_SECRET || "";
+    this.CLOUD_API_SECRET = process.env.CLOUD_API_SECRET || "";
   }
 
   public createLogger(name: string): bunyan {

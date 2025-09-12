@@ -18,6 +18,7 @@ export async function uploads(
         result: UploadApiResponse | undefined
       ) => {
         if (error) resolve(error);
+        console.log(error);
         resolve(result);
       }
     );
